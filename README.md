@@ -1,16 +1,17 @@
-## Hi there 👋
+# Olá, eu sou o Ruan Ferreira
 
-<!--
-**RuanFerreira533/RuanFerreira533** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor de Sistemas de Guarulhos (SP) e estudante de Engenharia de Software na Estácio.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Comecei na área de tecnologia como Jovem Aprendiz, passei por estágio e hoje atuo como Desenvolvedor de Sistemas Trainee, trabalhando com sistemas da área de Logística. No dia a dia analiso chamados com usuários e analistas, corrijo e melhoro sistemas e desenvolvo integrações e novos processos, da análise da necessidade até a implementação.
+
+## Tecnologias
+
+**Banco de dados e sistemas:** Oracle SQL, PL/SQL, Oracle Forms, Oracle Reports, Oracle SQL Developer
+
+**Web e scripts:** Python, HTML5, CSS3
+
+## Contato
+
+LinkedIn: https://www.linkedin.com/in/ruan-ferreira-b79778231/
